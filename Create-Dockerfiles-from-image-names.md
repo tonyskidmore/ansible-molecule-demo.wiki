@@ -23,4 +23,4 @@ If you get this you can begin troubleshooting by running with the `--debug` para
 molecule --debug create
 ```
 Some specific errors and solutions observed can be seen below:  
-[Aborting, target uses selinux but python bindings (libselinux-python) aren't installed!](https://github.com/tonyskidmore/ansible-molecule-demo/wiki/_new)
+[Aborting, target uses selinux but python bindings (libselinux-python) aren't installed!](https://github.com/tonyskidmore/ansible-molecule-demo/wiki/Aborting,-target-uses-selinux-but-python-bindings-(libselinux-python)-aren't-installed!)
